@@ -1,0 +1,184 @@
+<style>
+/* Font import for better look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+/* Pure content ko center mein laane ke liye wrapper */
+.sio-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh; 
+  padding: 20px;
+}
+
+.sio-landing-wrap {
+  max-width: 550px; 
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+/* Pulse Effect Animation */
+@keyframes pulse-blue {
+  0% { box-shadow: 0 0 0 0 rgba(11, 110, 184, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(11, 110, 184, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(11, 110, 184, 0); }
+}
+
+/* Button Styling with Underline Fix */
+.sio-btn {
+  display: block;
+  background: #0b6eb8 !important;
+  color: #ffffff !important;
+  padding: 18px 10px;
+  font-size: 16px; 
+  font-weight: 800;
+  border-radius: 50px; 
+  text-align: center;
+  /* Yahan se underline hatayi gayi hai */
+  text-decoration: none !important; 
+  border: none !important;
+  box-shadow: none;
+  
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  animation: pulse-blue 2s infinite;
+  width: 100%; 
+  box-sizing: border-box;
+  margin: 10px 0;
+}
+
+/* Hover aur Active state par underline fix */
+.sio-btn:hover, .sio-btn:focus, .sio-btn:active {
+  background: #095c9d !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transform: scale(1.02);
+  outline: none;
+}
+
+.sio-profile {
+  margin: 15px 0;
+}
+
+.sio-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.sio-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sio-headline {
+  color: #18c13d;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.sio-features {
+  margin: 0 auto;
+  padding: 5px 0;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.sio-feature {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin: 5px 0;
+  width: 100%;
+}
+
+.sio-feature p {
+  margin: 0;
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: center;
+  color: #333;
+}
+
+.sio-tick {
+  min-width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #eaf7ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: #18c13d;
+  font-size: 14px;
+}
+
+.sio-disclaimer {
+  margin-top: 25px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width:480px){
+  .sio-btn { font-size: 14px; padding: 15px 5px; }
+  .sio-headline { font-size: 22px; }
+  .sio-feature p { font-size: 12px; }
+}
+</style>
+
+<div class="sio-main-container">
+  <div class="sio-landing-wrap">
+
+    <a class="sio-btn" href="https://t.me/+8d6RXtFN1ms3Yjc1" target="_blank" rel="noopener noreferrer">
+      JOIN NOW FOR FREE TELEGRAM CHANNEL 🚀
+    </a>
+
+    <div class="sio-profile">
+      <div class="sio-avatar">
+        <img src="https://i.ibb.co/pr2zbBW2/Whats-App-Image-2025-11-08-at-12-28-10-PM.jpg" alt="Navjot Brar">
+      </div>
+      <div class="sio-headline">Navjot Brar</div>
+    </div>
+
+    <div class="sio-features">
+      <div class="sio-feature">
+        <div class="sio-tick">✓</div>
+        <p>Nifty, BankNifty & Options calls with 90% accuracy</p>
+      </div>
+      <div class="sio-feature">
+        <div class="sio-tick">✓</div>
+        <p>1-4 Risk Reward Ratio • Daily 2-3 calls</p>
+      </div>
+      <div class="sio-feature">
+        <div class="sio-tick">✓</div>
+        <p>Target 100+ Points Daily • Most Trusted Channel</p>
+      </div>
+      
+      <div style="margin: 15px 0; font-weight: 800; color: #0b6eb8; font-size: 16px;">
+        Join Today For FREE! 🚀
+      </div>
+    </div>
+
+    <a class="sio-btn" href="https://t.me/+8d6RXtFN1ms3Yjc1" target="_blank" rel="noopener noreferrer">
+      JOIN NOW FOR FREE TELEGRAM CHANNEL 🚀
+    </a>
+
+    <div class="sio-disclaimer">
+      <b style="color:#0a7a3a">Disclaimer:</b> Educational content only. Not SEBI registered. Trading involves risk.
+    </div>
+  </div>
+</div>
